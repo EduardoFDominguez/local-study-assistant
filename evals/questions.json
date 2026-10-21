@@ -1,0 +1,9 @@
+[
+  {"id": "algebra-linear", "subject": "algebra", "question": "Solve for x: 3x - 7 = 11.", "expect": "x\\s*=\\s*6\\b"},
+  {"id": "calc-product-rule", "subject": "calculus", "question": "Find the derivative of f(x) = x^3 sin(x).", "expect": "3\\s*x\\^\\{?2\\}?\\s*\\\\?sin.*x\\^\\{?3\\}?\\s*\\\\?cos|x\\^\\{?3\\}?\\s*\\\\?cos.*3\\s*x\\^\\{?2\\}?\\s*\\\\?sin"},
+  {"id": "prob-two-dice", "subject": "probability", "question": "A fair die is rolled twice. What is the probability that the sum is 7?", "expect": "\\\\frac\\{1\\}\\{6\\}|\\b1/6\\b"},
+  {"id": "discrete-subsets", "subject": "discrete math", "question": "How many subsets does a set with 5 elements have?", "expect": "\\b32\\b"},
+  {"id": "mc-prime", "subject": "multiple choice", "question": "Which of these is a prime number? A) 21 B) 27 C) 29 D) 33", "expect": "\\bC\\b|\\b29\\b"},
+  {"id": "physics-kinematics", "subject": "physics", "question": "A car accelerates uniformly from rest at 2 m/s^2 for 5 s. How far does it travel?", "expect": "\\b25\\b"},
+  {"id": "missing-info", "subject": "ambiguity", "question": "Find the area of the triangle.", "expect": "(?i)missing|not enough|not provided|insufficient|need (more|the)|no (dimensions|measurements|information)", "check_whole_answer": true}
+]

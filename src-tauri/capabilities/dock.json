@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "dock",
+  "description": "Edge buttons window: sends button presses to the sidebar as events. Nothing else.",
+  "windows": ["dock"],
+  "permissions": ["core:default"]
+}

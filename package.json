@@ -1,0 +1,41 @@
+{
+  "name": "local-study-assistant",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "test:backend": "node scripts/py.mjs -m unittest discover -s backend/tests -t backend",
+    "tauri": "tauri",
+    "app:dev": "tauri dev",
+    "app:build": "tauri build",
+    "setup:backend": "python -m venv backend/.venv && node scripts/py.mjs -m pip install -r backend/requirements.txt"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "2.12.4",
+    "@tauri-apps/plugin-global-shortcut": "^2",
+    "katex": "^0.19.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "^10",
+    "rehype-katex": "^7",
+    "remark-gfm": "^4",
+    "remark-math": "^6"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.12.3",
+    "@testing-library/react": "16.3.3",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "6.1.2",
+    "jsdom": "30.1.2",
+    "typescript": "~5.9.0",
+    "vite": "8.3.4",
+    "vitest": "5.0.4"
+  },
+  "overrides": {
+    "katex": "$katex"
+  }
+}

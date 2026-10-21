@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "workspace",
+  "description": "Study workspace window: events only (to talk to the sidebar). Files are opened through the shell's dialog commands, never by path from the page.",
+  "windows": ["workspace"],
+  "permissions": ["core:default"]
+}

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+__pycache__/
+*.pyc
+.venv/
+*.log
+.env
+.env.*
+# runtime data lives in %LOCALAPPDATA%\LocalStudyAssistant, but never commit a stray copy
+*.db
+config.json
+benchmarks/raw/
